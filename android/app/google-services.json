@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1018558809318",
+    "project_id": "my-product-app-minlee",
+    "storage_bucket": "my-product-app-minlee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018558809318:android:c0a95214740d7b418fe727",
+        "android_client_info": {
+          "package_name": "com.example.my_product_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBS9dv1tc8aOOJjgHwFEWANysnAFT_Xpng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
